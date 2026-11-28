@@ -26,7 +26,7 @@ import com.android.tools.smali.dexlib2.iface.reference.MethodReference
 val mediaEngineAndAIFixesPatch = bytecodePatch(
     name = "Media engine & AI fixes",
     description = "Bypasses the 0MB Mobile Data Download check for AI models and fixes font loading across Stories and UI to prevent blank text and fallback fonts.",
-    default = true,
+    default = false,
 ) {
     compatibleWith(AppCompatibilities.GOOGLE_PHOTOS)
     dependsOn(sharedExtensionPatch)

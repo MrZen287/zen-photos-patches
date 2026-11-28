@@ -1,3 +1,11 @@
+# Zen Photos Patches
+
+Zen Photos 0.1.0-dev.1 is a trial Morphe bundle for the original Google Photos 7.99.0.1007655401 ARM64 APK. It is derived from Akash-Sriram's Morphe Google Photos 1.18.0 and preserves its source provenance. The app can be installed alongside stock Photos using the GmsCore configuration.
+
+Included in the trial from the requested list are parallel installation, DCIM folder controls, local creation export, experimental UI options, and backup profiles. Hiding promos, hiding AI, and reducing telemetry still need to be ported to this APK. Server-side backup behavior and Fold 7 runtime compatibility are unverified. This bundle does not change Android device certification.
+
+See the release page for the signed MPP. The upstream project documentation follows.
+
 # Morphe Google Photos (MGP)
 
 Morphe patches for **Google Photos**, derived from [RookieEnough/De-Vanced](https://github.com/RookieEnough/De-Vanced), adding Pixel feature spoofing, GmsCore/MicroG support, in-app flag controls (referencing [polodarb/GMS-Flags-Reborn](https://github.com/polodarb/GMS-Flags-Reborn)), DCIM folder backup control (referencing [RevealedSoulEven/XposedPhotosFIX](https://github.com/RevealedSoulEven/XposedPhotosFIX)), and built-in Toolkit utilities (referencing [xob0t/Google-Photos-Toolkit](https://github.com/xob0t/Google-Photos-Toolkit)).

@@ -265,7 +265,7 @@ private val mc3DarkSchemeItems = mapOf(
 val amoledDarkThemePatch = resourcePatch(
     name = "AMOLED dark theme",
     description = "Makes Google Photos dark surfaces true black while keeping light mode untouched.",
-    default = true,
+    default = false,
 ) {
     compatibleWith(AppCompatibilities.GOOGLE_PHOTOS)
 
